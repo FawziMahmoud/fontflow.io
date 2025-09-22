@@ -1,0 +1,4 @@
+/* Addresses the cookie notice styling. Successfully integrated. */
+:host {
+  display: block;
+}

@@ -1,0 +1,31 @@
+/* File: src/preview/preview/preview.component.css */
+/* We originally had "min-height: 100vh" to fill the view, but it can cause extra scroll. */
+
+.preview-layout {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /* background: linear-gradient(...) - remains the same */
+  background: linear-gradient(to bottom right, #030712, #111827, #000000);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  /* Optional border or additional styling can be added here */
+}
+
+.toolbar-wrapper {
+  /* Ensures the toolbar also spans the full width */
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: inherit;
+}
+
+.preview-main {
+  flex: 1;
+  overflow: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+}

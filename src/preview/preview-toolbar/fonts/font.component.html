@@ -1,0 +1,15 @@
+<div class="font-dropdown">
+  <button (click)="toggleDropdown()" class="font-button">
+    <span [style.fontFamily]="selectedFont.name">{{selectedFont.name}}</span>
+    <lucide-icon name="chevron-down" class="w-4 h-4 ml-2"></lucide-icon>
+  </button>
+  <div class="dropdown-menu" [class.show]="isOpen">
+    <div
+      *ngFor="let font of fonts"
+      (click)="selectFont(font)"
+      class="dropdown-item"
+      [style.fontFamily]="font.name">
+      {{font.name}}
+    </div>
+  </div>
+</div>

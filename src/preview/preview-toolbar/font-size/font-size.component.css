@@ -1,0 +1,27 @@
+
+.font-size-dropdown {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 50;
+}
+
+.font-size-label {
+  font-size: 0.875rem;
+  color: #f9fafb;
+}
+
+.font-size-select {
+  background: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+  color: #f9fafb;
+  padding: 0.4rem 0.5rem;
+  cursor: pointer;
+  min-height: 2rem;
+}
+
+.font-size-select:hover {
+  background: rgba(255, 255, 255, 0.1);
+}

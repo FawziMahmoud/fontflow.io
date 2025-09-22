@@ -1,0 +1,23 @@
+
+
+1. Paste text or equations from ChatGPT (use its “Copy” button) or elsewhere into the Editor.
+2. In the Preview, choose a handwriting font for a personal, handwritten style.
+3. Press Ctrl+F to open Find & Replace and refine your text as needed.
+4. Click Export PDF to print or save your finalized document.
+
+ Einstein Field Equations
+  \[
+    R_{\mu\nu} \;-\; \tfrac{1}{2} R \, g_{\mu\nu} \;+\; \Lambda \, g_{\mu\nu}
+    \;=\;
+    \frac{8\,\pi\,G}{c^{4}}\,T_{\mu\nu}.
+  \]
+
+ Sigma Notation
+  \[
+    \sum_{n=1}^{\infty} \frac{1}{n^2} \;=\; \frac{\pi^2}{6}.
+  \]
+
+Exponential Integral
+  \[
+    \int_{0}^{\infty} x^n e^{-x} \, dx \;=\; n!.
+  \]

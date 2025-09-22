@@ -1,0 +1,25 @@
+/* editor\monaco-editor\monaco-editor.component.css */
+.monaco-container {
+  width: 90%;
+  margin: 0 auto;
+  display: block;
+  height: 800px;
+  border: 1px solid #333;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+::ng-deep .monaco-editor,
+::ng-deep .monaco-editor .margin,
+::ng-deep .monaco-editor .margin-view-overlays,
+::ng-deep .monaco-editor-background {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+::ng-deep .monaco-editor .view-overlays .current-line,
+::ng-deep .monaco-editor .view-overlays .current-line-margin {
+  background-color: transparent !important;
+  border: none !important;
+}

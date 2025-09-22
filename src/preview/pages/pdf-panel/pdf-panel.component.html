@@ -1,0 +1,12 @@
+ <div class="pdf-panel-container" #pdfPanelContainer>
+  <div class="pdf-panel">
+    <div class="page-wrapper" *ngFor="let p of pages; let i = index">
+      <app-page
+        [pageContent]="p"
+        [fontName]="currentFontName"
+        [fontSize]="currentFontSize"
+      ></app-page>
+      <div class="page-number">Page {{ i + 1 }}</div>
+    </div>
+  </div>
+</div>

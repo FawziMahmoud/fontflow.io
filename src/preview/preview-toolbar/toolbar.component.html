@@ -1,0 +1,14 @@
+<!-- src/preview/preview-toolbar/toolbar.component.html -->
+<div class="preview-toolbar">
+  <div class="toolbar-content">
+    <div class="toolbar-left">
+      <app-font class="font-selector" (fontChange)="onFontChanged($event)"></app-font>
+      <!-- New custom font upload component -->
+      <app-custom-font-upload></app-custom-font-upload>
+      <app-pdf-button class="export-button"></app-pdf-button>
+    </div>
+    <div class="toolbar-right">
+      <!-- (Other toolbar items, if any) -->
+    </div>
+  </div>
+</div>

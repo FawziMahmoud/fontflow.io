@@ -1,0 +1,11 @@
+<!-- File: src/preview/preview/preview.component.html -->
+<section class="preview-layout text-black" #previewContainer>
+
+  <header class="toolbar-wrapper">
+    <app-preview-toolbar (fontSelected)="onFontSelected($event)"></app-preview-toolbar>
+  </header>
+
+  <main class="preview-main">
+    <app-pdf-panel [pages]="pages"></app-pdf-panel>
+  </main>
+</section>

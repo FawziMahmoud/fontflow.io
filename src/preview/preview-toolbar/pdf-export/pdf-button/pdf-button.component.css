@@ -1,0 +1,146 @@
+/* pdf-button.component.css */
+.export-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  cursor: pointer;
+  backdrop-filter: blur(16px);
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.export-button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(59, 130, 246, 0.1), rgba(168, 85, 247, 0.1), rgba(236, 72, 153, 0.1));
+  opacity: 0;
+  transition: opacity 0.7s ease 75ms;
+}
+
+.export-button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(59, 130, 246, 0.05), rgba(168, 85, 247, 0.05), rgba(236, 72, 153, 0.05));
+  opacity: 0;
+  transition: opacity 1s ease 150ms;
+}
+
+.export-button .shine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transform: translateX(-100%);
+  transition: transform 1s ease 300ms;
+}
+
+.export-button .content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  z-index: 1;
+  transition: transform 0.5s ease;
+}
+
+.export-button .icon-wrapper {
+  position: relative;
+  transition: all 0.5s ease;
+}
+
+.export-button .icon-glow {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(59, 130, 246, 0.3);
+  filter: blur(8px);
+  transform: scale(0);
+  transition: all 0.7s ease 200ms;
+}
+
+.export-button lucide-icon {
+  width: 20px;
+  height: 20px;
+  color: rgba(255, 255, 255, 0.9);
+  transition: color 0.5s ease;
+}
+
+.export-button .corner-accent {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 2rem;
+  height: 2rem;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.3), rgba(168, 85, 247, 0.3));
+  filter: blur(4px);
+  opacity: 0;
+  transition: all 1s ease 200ms;
+}
+
+.export-button .edge-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 0.75rem;
+  background: linear-gradient(to right, rgba(59, 130, 246, 0.05), transparent, rgba(168, 85, 247, 0.05));
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.export-button:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.2);
+}
+
+.export-button:hover::before,
+.export-button:hover::after {
+  opacity: 1;
+}
+
+.export-button:hover .shine {
+  transform: translateX(100%);
+}
+
+.export-button:hover .content {
+  transform: scale(1.05);
+}
+
+.export-button:hover .icon-wrapper {
+  transform: translateX(4px);
+}
+
+.export-button:hover .icon-glow {
+  transform: scale(1);
+}
+
+.export-button:hover lucide-icon {
+  color: rgba(255, 255, 255, 1);
+}
+
+.export-button:hover .corner-accent {
+  opacity: 1;
+  transform: scale(1.1) rotate(12deg);
+}
+
+.export-button:hover .edge-glow {
+  opacity: 1;
+}
+
+@media (max-width: 640px) {
+  .export-button {
+    padding: 0.625rem 1.25rem;
+    font-size: 0.8125rem;
+  }
+
+  .export-button lucide-icon {
+    width: 18px;
+    height: 18px;
+  }
+}

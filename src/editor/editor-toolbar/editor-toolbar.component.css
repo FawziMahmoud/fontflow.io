@@ -1,0 +1,39 @@
+/* Updated toolbar styles to match preview toolbar */
+.editor-toolbar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  width: calc(100% + 1rem);
+  margin-left: -1rem;
+  min-height: 3rem;
+  box-sizing: border-box;
+  background: transparent;
+  padding: 0.5rem 0;
+  animation: fadeIn 0.3s ease;
+}
+
+.toolbar-content {
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

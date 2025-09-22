@@ -1,0 +1,16 @@
+:root {
+  --gray-900: #121212;
+  --gray-800: #1e1e1e;
+}
+
+/* Prevent scrolling; ensure single screen view */
+html, body, .h-screen, .flex-1, .flex {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: auto;
+}
+
+
+/* The root element sets no vertical scroll. The header plus placeholders
+   occupy the full viewport height in a single page. */

@@ -1,0 +1,13 @@
+
+<div
+  class="page-container pdf-page"
+  [innerHTML]="sanitizedPageContent"
+  [ngStyle]="{
+    'font-family': fontName,
+    'font-size': fontSize + 'px',
+    'min-height': '11.69in',
+    'max-height': '11.69in',
+    'overflow-y': 'hidden',
+    'overflow-x': 'visible'
+  }"
+></div>

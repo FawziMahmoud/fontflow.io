@@ -1,0 +1,15 @@
+<!-- font-size-toolbar.component.html -->
+<div class="font-size-control">
+  <div class="decrease-area"
+       [class.active]="direction === 'left'"
+       (click)="decreaseFontSize()">
+  </div>
+  <div class="increase-area"
+       [class.active]="direction === 'right'"
+       (click)="increaseFontSize()">
+  </div>
+
+  <span class="size-display" [class.animate]="isAnimating">
+    {{fontSize}}
+  </span>
+</div>

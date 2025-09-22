@@ -1,0 +1,37 @@
+/* Full-width border spanning edge to edge. */
+.preview-toolbar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  /* Expand beyond parent padding */
+  width: calc(100% + 1rem);
+  /* Shift left to offset that added width */
+  margin-left: -1rem;
+
+  min-height: 3rem;
+  box-sizing: border-box;
+  background: transparent;
+
+  padding: 0.5rem 0; /* Only vertical padding */
+  animation: fadeIn 0.3s ease;
+}
+
+.toolbar-content {
+  /* Keep normal left/right padding for content */
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.toolbar-left,
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Other styles remain unchanged... */

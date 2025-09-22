@@ -1,0 +1,15 @@
+
+.page-container {
+  width: 8.27in;
+  height: 11.69in;
+  margin: 0 auto;
+
+  padding: 0.5in;
+  box-sizing: border-box;
+  background: #fff;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
+  line-height: 1.5;
+}
+

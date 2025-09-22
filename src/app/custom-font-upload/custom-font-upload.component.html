@@ -1,0 +1,18 @@
+<div class="custom-font-upload">
+  <input
+    type="file"
+    accept=".ttf,.otf,.woff,.woff2"
+    (change)="onFileSelected($event)"
+    id="fontFileInput"
+    hidden
+  >
+  <button
+    type="button"
+    class="font-button"
+    [class.selected]="buttonState === 'selected'"
+    [class.applied]="buttonState === 'applied'"
+    (click)="onButtonClick()"
+  >
+    <span class="button-label">{{ buttonLabel }}</span>
+  </button>
+</div>

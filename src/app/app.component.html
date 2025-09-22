@@ -1,0 +1,62 @@
+<!-- app.component.html -->
+<header
+  class="relative bg-gradient-to-br from-gray-950 via-gray-900 to-black border-b border-white/10 backdrop-blur-xl px-6 py-3"
+  role="banner"
+>
+  <div
+    class="absolute inset-0 bg-gradient-to-br from-blue-600/5 via-purple-600/5 to-pink-600/5 pointer-events-none"
+  ></div>
+
+  <div class="relative z-10 flex items-center justify-between">
+    <div class="flex items-center space-x-4">
+      <div class="logo-container">
+        <h1 class="logo-text">Font Flow</h1>
+      </div>
+    </div>
+
+    <div class="header-container">
+      <button
+        [routerLink]="'/split'"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        class="header-button"
+      >
+        <div class="shine"></div>
+        <div class="content">
+          <lucide-icon name="layout"></lucide-icon>
+          Split View
+        </div>
+      </button>
+
+      <button
+        [routerLink]="'/editor'"
+        routerLinkActive="active"
+        class="header-button"
+      >
+        <div class="shine"></div>
+        <div class="content">
+          <lucide-icon name="file-text"></lucide-icon>
+          Editor
+        </div>
+      </button>
+
+      <button
+        [routerLink]="'/preview'"
+        routerLinkActive="active"
+        class="header-button"
+      >
+        <div class="shine"></div>
+        <div class="content">
+          <lucide-icon name="eye"></lucide-icon>
+          Preview
+        </div>
+      </button>
+    </div>
+  </div>
+</header>
+
+<app-home-page></app-home-page>
+<router-outlet></router-outlet>
+
+<!-- Cookie banner -->
+<app-cookie-consent></app-cookie-consent>

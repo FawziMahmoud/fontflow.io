@@ -1,0 +1,14 @@
+
+<div class="font-size-dropdown">
+  <label class="font-size-label" for="fontSizeSelect">Size</label>
+  <select
+    id="fontSizeSelect"
+    [value]="selectedSize"
+    (change)="onSizeSelected($any($event.target).value)"
+    class="font-size-select"
+  >
+    <option *ngFor="let size of fontSizes" [value]="size">
+      {{ size }}
+    </option>
+  </select>
+</div>
